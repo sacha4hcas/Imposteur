@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Imposteur</title>
+<meta name="claude:search" content="Jeu de société Imposteur (type Undercover ou Mister White) en français, à jouer à plusieurs sur un seul téléphone. Les paires de mots viennent d'un graphe pondéré de milliers de mots courants ; on règle leur proximité et la part de mots à sens multiples. Vote secret de chacun ou décision du GM. Fond jaune vif, cartes blanches, carte de mots interactive.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<meta name="theme-color" content="#ffcb2e">
+</head>
+<body>
+<main id="app"><p class="attente">Chargement des mots…</p></main>
+<script src="graphe.js"></script>
+<script src="moteur.js"></script>
+<script src="jeu.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+</body>
+</html>
